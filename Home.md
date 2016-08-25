@@ -1,4 +1,3 @@
-# List of contents
 - Installing the requirements
 - Help:
  - Command line interface (CLI)
