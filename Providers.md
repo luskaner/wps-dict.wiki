@@ -20,16 +20,19 @@ Providers suggest to the system how to proceed depending on the _OUI_ (vendor pa
  * `netaddr` to parse and manipulate _BSSID_'s.
 1. Create a class named `ProviderName` where the _Name_ is the provider name in _StudlyCaps_ subclassing the class showed by the table.
 1. Implement the function showed by the table.
- 1. Create a new var to store the `ProviderResults` (_if it is not a online queryable provider_)
- 1. For each result fetched create a new `ProviderResult` using the following constructor:
+
+ i. Create a new var to store the `ProviderResults` (_if it is not a online queryable provider_)
+
+ ii. For each result fetched create a new `ProviderResult` using the following constructor:
   ```python
     def __init__(self, starting_mac: str, tools=None, pins=None)
   ```
-    and add it to the `ProviderResults` (_if it is not a online queryable provider_) using the following method:
+     and add it to the `ProviderResults` (_if it is not a online queryable provider_) using the following method:
   ```python
      def add(self, provider_result: ProviderResult) -> None
   ```
- 1. Return `ProviderResults` or `ProviderResult` where appropriate.
+
+ iii. Return `ProviderResults` or `ProviderResult` where appropriate.
 1. Add a dictionary key to the `list.py` file in the subfolder shown by the table, where the key is the provider's name and the value is `name.ProviderName` where the name is _obviously_ the provider's name.
 
 ## Cheatsheet table
