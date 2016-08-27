@@ -1,6 +1,6 @@
 - Installing the requirements
 - Help:
- - [CLI help](Command line interface (CLI))
+ - [Command line interface (CLI)](CLI help)
  - Graphical user interface (GUI)
 - Extending the application:
  - [Providers](Providers)
