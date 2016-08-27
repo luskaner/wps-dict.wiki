@@ -52,3 +52,31 @@ Providers suggest to the system how to proceed depending on the _OUI_ (vendor pa
         </tr>
     </tbody>
 </table>
+
+## Sample provider
+
+_builtin_ provider located in `offline/builtin.py`:
+
+```python
+from ..core.base import DumpProviderBase
+from ...providers.core.results import ProviderResult, ProviderResults
+
+class ProviderBuiltin(DumpProviderBase):
+    @staticmethod
+    def load_all() -> ProviderResults:
+        results = ProviderResults()
+        results.add(ProviderResult('123456', pins=['12345678']))
+        return results
+```
+
+## Provider list
+
+Provider listing (_in this case the offline ones_) located in `offline/list.py`:
+
+```python
+from . import *
+
+offline_providers = {
+    'builtin': builtin.ProviderBuiltin,
+}
+```
