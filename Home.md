@@ -4,5 +4,5 @@
  - Graphical user interface (GUI)
 - Extending the application:
  - [Providers](Providers)
-   * [Database format](Provider' s database format)
+   * [Database format](Provider's database format)
  - Tools
