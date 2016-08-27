@@ -28,7 +28,7 @@ Providers suggest to the system how to proceed depending on the _OUI_ (vendor pa
     def __init__(self, starting_mac: str, tools=None, pins=None)
   ```
      where:
-     * `starting_mac`: the first 6 digits of the mac (_without separator_).
+     * `starting_mac`: the first 6 hex digits (_case insensitive_) of the mac (_without separator_).
      * `tools`: list of strings of the tools identifiers (_see [`tools/list.py`](/luskaner/wps-dict/blob/master/wps_dict/wps_dict/tools/list.py) for the possible values_ that are the dict keys).
      * `pins`: list of strings of 8 digit pins (_whether the checksum is valid does not matter_).
 
