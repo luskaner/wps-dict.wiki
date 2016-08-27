@@ -18,6 +18,7 @@ Providers suggest to the system how to proceed depending on the _OUI_ (vendor pa
         <tr>
             <td><b>Type</b></td>
             <td><b>Directory</b></td>
+            <td><b>Class name</b></td>
             <td><b>Base class</b></td>
             <td><b>Function signature</b></td>
         </tr>
@@ -26,16 +27,19 @@ Providers suggest to the system how to proceed depending on the _OUI_ (vendor pa
         <tr>
             <td>Offline</td>
             <td><i>offline</i></td>
+            <td><code>OfflineProvider<i>Name</i></code></td>
             <td rowspan="2"><code>DumpProviderBase</code><br/>(<i>core/base.py</i>)</td>
             <td rowspan="2"><code>def load_all() -> ProviderResults</code></td>
         </tr>
         <tr>
-            <td>Online<br/>(<i>downloadable</i>)</td>
-            <td><i>online/downloadable</i></td>
+            <td>Online<br/>(<i>downloadable</i>)</td>            
+            <td><i>online/<br/>downloadable</i></td>
+            <td><code>OnlineDownloadableProvider<i>Name</i></code></td>
         </tr>
         <tr>
             <td>Online<br/>(<i>queryable</i>)</td>
-            <td><i>online/queryable</i></td>
+            <td><i>online/<br/>queryable</i></td>
+            <td><code>OnlineQueryableProvider<i>Name</i></code></td>
             <td><code>OnlineQueryableProviderBase</code><br/>(<i>online/queryable/core/base.py</i>)</td>
             <td><code>def load(mac: EUI) -> ProviderResult</code></td>
         </tr>
