@@ -14,13 +14,23 @@ Providers suggest to the system how to proceed depending on the _OUI_ (vendor pa
 # Creating a new provider
 
 1. Create a new _Python_ in the directory showed by the table named `name.py` where the _name_ is the provider name in _lowercase_.
-2. Import the libraries as needed (_try to not use any external dependency_), you may use:
- * `requests` to do HTTP(S) requests.
- * `pyquery` to parse (X)HTML responses.
- * `netaddr` to parse and manipulate BSSID's.
-3. Create a class named `ProviderName` where the _Name_ is the provider name in _StudlyCaps_ subclassing the class showed by the table.
-4. Implement the function showed by the table.
-5. Add a dictionary key to the `list.py` file in the subfolder shown by the table, where the key is the provider's name and the value is `name.ProviderName` where the name is _obviously_ the provider's name.
+1. Import the libraries as needed (_try to not use any external dependency_), you may use:
+ * `requests` to do _HTTP(S)_ requests.
+ * `pyquery` to parse _(X)HTML_ responses.
+ * `netaddr` to parse and manipulate _BSSID_'s.
+1. Create a class named `ProviderName` where the _Name_ is the provider name in _StudlyCaps_ subclassing the class showed by the table.
+1. Implement the function showed by the table.
+ 1. Create a new var to store the `ProviderResults` (_if it is not a online queryable provider_)
+ 1. For each result fetched create a new `ProviderResult` using the following constructor:
+  ```python
+    def __init__(self, starting_mac: str, tools=None, pins=None)
+  ```
+    and add it to the `ProviderResults` (_if it is not a online queryable provider_) using the following method:
+  ```python
+     def add(self, provider_result: ProviderResult) -> None
+  ```
+ 1. Return `ProviderResults` or `ProviderResult` where appropriate.
+1. Add a dictionary key to the `list.py` file in the subfolder shown by the table, where the key is the provider's name and the value is `name.ProviderName` where the name is _obviously_ the provider's name.
 
 ## Cheatsheet table
 
