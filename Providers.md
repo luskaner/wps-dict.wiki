@@ -20,7 +20,7 @@ Providers suggest to the system how to proceed depending on the _OUI_ (vendor pa
  * `netaddr` to parse and manipulate BSSID's.
 3. Create a class named `ProviderName` where the _Name_ is the provider name in _StudlyCaps_ subclassing the class showed by the table.
 4. Implement the function showed by the table.
-5. Add a dictionary key to the `list.py` file in the subfolder shown by the table, where the key is provider's name and the value is the `name.ProviderName` where the name is _obviously_ the provider's name.
+5. Add a dictionary key to the `list.py` file in the subfolder shown by the table, where the key is provider's name and the value is `name.ProviderName` where the name is _obviously_ the provider's name.
 
 ## Cheatsheet table
 
