@@ -3,5 +3,5 @@
  - Command line interface (CLI)
  - Graphical user interface (GUI)
 - Extending the application:
- - Providers
+ - [Providers](Providers)
  - Tools
